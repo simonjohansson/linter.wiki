@@ -3,15 +3,16 @@
 Top level key `org` **must** be set to the Cloud Foundry environment you wish to deploy to
 
 ## MISSING_FIELD: tasks
-Top level key `tasks` **must** be a list of at least one of the following `build`, `test`
+Top level key `tasks` **must** be a list of at least one of the following `run`, `deploy`
 
 i.e
 
 ```
 ...
 tasks:
- - task: build
- - task: test
+ - task: run
+ - task: run
+ - task: deploy
 ```
 
 ## MISSING_FIELD: repo
