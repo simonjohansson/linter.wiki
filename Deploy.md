@@ -22,3 +22,6 @@ i.e
 vAr <- BAD
 VAR <- GOOD
 ```
+
+## BAD_VALUE: secret value
+If you have specified a secret value in `env` it **must** be present in `/concourse/TEAM_NAME/PIPELINE_NAME/foo_param` in our Vault!
