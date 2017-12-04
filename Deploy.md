@@ -27,9 +27,9 @@ VAR <- GOOD
 If you have specified a secret value in `vars` it **must** be present in `/concourse/TEAM_NAME/PIPELINE_NAME/foo_param` in our Vault!
 
 ## LINTER_ERROR: 
-If you have secrets in `vars` you **must** start your linter with login to Vault so the linter can resolve the secrets.
+If you have secrets in `vars` you **must** start your linter with token to Vault so the linter can resolve the secrets and verify that the secrets you have specified are actually present.
 
 i.e
 ```
-docker run -v $PWD:/opt/code linter -t lint -u username -p password
+docker run -v $PWD:/opt/code linter -t lint -v vaultToken
 ```
