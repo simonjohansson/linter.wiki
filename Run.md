@@ -18,7 +18,7 @@ For example, the content of the file at path `command` might look like
 ## MISSING_FIELD: image
 `image` **must** be docker image to run the `command` in. 
 
-If you just want to do something simple like running a static binary, or show the content of the filesystem I reccomend `busybox`.
+Note that the docker image you choose **must** have bash on the path.
 
 ## MISSING_FILE
 The specified file in the `command` field must exist on the filesystem
