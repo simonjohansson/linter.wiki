@@ -24,4 +24,12 @@ VAR <- GOOD
 ```
 
 ## BAD_VALUE: secret value
-If you have specified a secret value in `env` it **must** be present in `/concourse/TEAM_NAME/PIPELINE_NAME/foo_param` in our Vault!
+If you have specified a secret value in `vars` it **must** be present in `/concourse/TEAM_NAME/PIPELINE_NAME/foo_param` in our Vault!
+
+## LINTER_ERROR: 
+If you have secrets in `vars` you **must** start your linter with login to Vault so the linter can resolve the secrets.
+
+i.e
+```
+docker run -v $PWD:/opt/code linter -t lint -u username -p password
+```
