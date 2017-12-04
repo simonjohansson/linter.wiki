@@ -1,4 +1,14 @@
+# Schema
+```
+---
+env: str, required=True
+manifest: str, required=False, default = 'manifest.yml'
+```
+
 # Errors
 
 ## MISSING_FIELD: env
-Top level key `env` **must** be set to the Cloud Foundry environment you wish to deploy to
+Top level key `env` **must** be set to the Cloud Foundry environment you wish to deploy to, i.e `live`/`dev` which corresponds to a Cloud Foundry space.
+
+## MISSING_FILE
+You **must** have a valid Cloud Foundry manifest the path specified by the `manifest` field
