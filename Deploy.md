@@ -3,6 +3,7 @@
 ---
 env: str, required=True
 manifest: str, required=False, default = 'manifest.yml'
+vars: map<str, str>
 ```
 
 # Errors
@@ -12,3 +13,12 @@ Top level key `env` **must** be set to the Cloud Foundry environment you wish to
 
 ## MISSING_FILE
 You **must** have a valid Cloud Foundry manifest the path specified by the `manifest` field
+
+## BAD_VALUE: vars
+keys in the `vars` map **must** be all upper case.
+
+i.e 
+```
+vAr <- BAD
+VAR <- GOOD
+```
