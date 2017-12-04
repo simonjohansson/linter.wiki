@@ -6,7 +6,20 @@ command: str, required
 # Errors
 ## MISSING_FIELD: command
 `command` **must** a relative path from repo root to a executable script for the task
+for exampel `test.sh`, `ci/test.sh`, `my-path-relative-to-root/some-path/doSomething.sh`
+
+For example, the content of the file at path `command` might look like
+
+```bash
+#!/usr/bin/env bash
+./gradlew clean test
+```
+
 
 ## MISSING_FILE
 The specified file in the `command` field must exist on the filesystem
 
+## NOT_EXECUTABLE
+The specified file in the `command` field must be executable
+
+`chmod +x path-to-file-specified-in-command`
