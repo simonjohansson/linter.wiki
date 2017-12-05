@@ -1,3 +1,12 @@
+# Getting a token
+Access your Personal Access Tokens in GitHub at https://github.com/settings/tokens. Generate a new Token that has the scope read:org. Save the generated token. This is what you will provide to vault.
+
+To login
+```
+$ vault auth -method=github token=TOKEN_FROM_ABOVE
+```
+
+The token will be stored at `~/.vault-token`
 # Errors
 
 ## LINTER_ERROR: 
@@ -5,12 +14,7 @@ If you have secrets in `vars` you **must** start your linter with token to Vault
 
 i.e
 ```
-docker run -v $PWD:/opt/code linter -t lint -v vaultToken
-```
-
-You get the token by....
-```
-fill in.
+docker run -v $PWD:/opt/code linter -t lint -v $(cat ~/.vault-token)
 ```
 
 ## BAD_VALUE: key error
