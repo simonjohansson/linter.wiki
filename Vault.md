@@ -28,3 +28,12 @@ i.e
 $ vault write concourse/org/appName/name firstname=Simon
 Success! Data written to: concourse/engineering-enablement/test-repo/name
 ```
+
+## BAD_VALUE: upper case
+keys in the `vars` map **must** be all upper case.
+
+i.e 
+```
+vAr <- BAD
+VAR <- GOOD
+```
