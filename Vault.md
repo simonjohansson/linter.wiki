@@ -25,12 +25,19 @@ Keys **must** be defined like `((map.value))`
 
 If you have specified a secret like ((name.firstname)) you **must** stick it in Vault.
 
+There are two levels
+```
+/springernature/org/appName/name have precedence over
+/springernature/org/name
+```
+
+
 i.e
 ```
-# Cannot resolve 'firstname' in '/concourse/org/appName/name'
+# Cannot resolve 'firstname' in '/springernature/org/appName/name' or '/springernature/org/name'
 
-$ vault write concourse/org/appName/name firstname=Simon
-Success! Data written to: concourse/engineering-enablement/test-repo/name
+$ vault write springernature/org/appName/name firstname=Simon
+Success! Data written to: springernature/engineering-enablement/test-repo/name
 ```
 
 ## BAD_VALUE: upper case
