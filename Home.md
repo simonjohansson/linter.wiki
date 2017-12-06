@@ -3,7 +3,7 @@
 
 But, the configuration of a pipeline can be a bit... verbose.
 
-Sometimes you just want to test, build and deploy to Cloud Foundry without understand all of the millions of configuration options presented by Concourse.
+Sometimes you just want to test, build and deploy to Cloud Foundry without understand all of the millions of configuration options presented to you.
 
 Oh, and it integrates seamlessly with [HashiCorp Vault](https://www.vaultproject.io) and Github for auth to Vault and Concourse.
 
