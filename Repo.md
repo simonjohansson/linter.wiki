@@ -19,7 +19,7 @@ To add a deploy key for your repo
 $ ssh-keygen -f /tmp/deployKey
 ```
 
-* Stick the content of the public key, `deployKey.pub` in `https://github.com/springernature/YOUR-REPO/settings/keys/new`
+* Stick the content of the public key, `/tmp/deployKey.pub` in `https://github.com/springernature/YOUR-REPO/settings/keys/new`
 
 * Stick the content of the private and public key in vault.
 
