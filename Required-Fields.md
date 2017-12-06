@@ -17,7 +17,7 @@ tasks:
 ```
 
 ## MISSING_FIELD: repo
-Top level key `tasks` **must** exist
+Top level key `repo` **must** exist
 
 ```
 repo:
