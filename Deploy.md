@@ -18,7 +18,7 @@ You must specify `api`, `organization`, `password`, `username`, `space`.
 
 i.e
 ```
--tasks:
+tasks:
 - task: deploy
   api: asdf
   organization: asdf
