@@ -34,9 +34,9 @@ There are two levels
 
 i.e
 ```
-# Cannot resolve 'firstname' in '/springernature/org/appName/name' or '/springernature/org/name'
+# Cannot resolve 'firstname' in '/springernature/engineering-enablement/test-repo/name' or '/springernature/engineering-enablement/name'
 
-$ vault write springernature/org/appName/name firstname=Simon
+$ vault write /springernature/engineering-enablement/test-repo/name firstname=Simon
 Success! Data written to: springernature/engineering-enablement/test-repo/name
 ```
 
