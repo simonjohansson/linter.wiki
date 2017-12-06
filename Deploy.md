@@ -26,13 +26,3 @@ tasks:
   username: asdf
   space: asdf
 ```
-
-## BAD_VALUE: password
-You **must** have password as a secret
-
-i.e
-```
--tasks:
-- task: deploy
-  password: ((cf-credentials.password))
-```
