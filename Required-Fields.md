@@ -17,4 +17,10 @@ tasks:
 ```
 
 ## MISSING_FIELD: repo
-Top level key `tasks` **must** be a git uri
+Top level key `tasks` **must** exist
+
+```
+repo:
+  uri: gituri.com/blah.git|git@github..../blah.git, required
+  private_key: ((vault.var)), required if uri is SSH
+```
