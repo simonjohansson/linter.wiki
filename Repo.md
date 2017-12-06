@@ -11,3 +11,20 @@ repo:
   uri: git@github.com:simonjohansson/linter.git
   private_key: ((deploy-key.private))
 ```
+
+To add a deploy key for your repo
+
+* Generate a new keypair
+```
+$ ssh-keygen -f /tmp/deployKey
+```
+
+* Stick the content of the public key, `deployKey.pub` in `https://github.com/springernature/YOUR-REPO/settings/keys/new`
+
+* Stick the content of the private and public key in vault.
+
+```
+$ vault write /concourse/YOUR-ORG/YOUR-REPO-NAME/deploy-key \
+  private="$(cat /tmp/deployKey)" \
+  public="$(cat /tmp/deployKey.pub)"
+```
