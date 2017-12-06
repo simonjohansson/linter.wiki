@@ -22,7 +22,6 @@ $ ssh-keygen -f /tmp/deployKey
 * Stick the content of the public key, `/tmp/deployKey.pub` in `https://github.com/springernature/YOUR-REPO/settings/keys/new`
 
 * Stick the content of the private and public key in vault.
-
 ```
 $ vault write /concourse/YOUR-ORG/YOUR-REPO-NAME/deploy-key \
   private="$(cat /tmp/deployKey)" \
