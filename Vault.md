@@ -27,7 +27,7 @@ If you have specified a secret like ((name.firstname)) you **must** stick it in 
 
 There are two levels
 ```
-/springernature/org/appName/name have precedence over
+/springernature/org/repoName/name have precedence over
 /springernature/org/name
 ```
 
