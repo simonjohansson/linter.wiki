@@ -1,5 +1,5 @@
 # Getting a token
-Access your Personal Access Tokens in GitHub at https://github.com/settings/tokens. Generate a new Token that has the scope read:org. Save the generated token. This is what you will provide to vault.
+Access your Personal Access Tokens in GitHub at https://github.com/settings/tokens. Generate a new token that has the scope read:org. Save the generated token. This is what you will provide to vault.
 
 To login
 ```
